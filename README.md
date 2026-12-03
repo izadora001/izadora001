@@ -1,16 +1,14 @@
-## Hi there 👋
+## oii sou a isadora e vou estar falando sobre mim: ✨
 
-<!--
-**izadora001/izadora001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Estudando **[atualmente estou estudando desenvolvimento de sistema**
+- 💻 Focada em aprender **no meu dia a dia gosto de ver videos onde o assunto é biologia**
+- 🚀 Construindo meus primeiros projetos na área de tecnologia
+- 📚 Apaixonada por **livros,desenhar,pintar,croche e costurar gosto de aprender coisas novas**
+- 📫 Onde me encontrar: **isadora.mariana.santos@escola.pr.gov.br**
+- ## oii sou a isadora e vou estar falando sobre mim: ✨
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Algumas curiosidades sobre mim 🌸
+- ☕ Não começo o dia sem **ver meus cachorros e colocar musicas enquanto me arrumo**
+- 🎧 Gosto de programar ouvindo **rap de anime, sertanejo universitario e louvor**
+- 🎮 No tempo livre adoro **ler um pouco, jogar roblox  ou free fire, pintar, desenhar e ver anime**
+- ⚡ Fun fact: **adoro biologia marinha**
